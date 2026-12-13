@@ -1,0 +1,6 @@
+{
+  "name": "Folio",
+  "description": "Visual inspiration board and semantic notes library powered by multimodal mood and visual similarity search.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
